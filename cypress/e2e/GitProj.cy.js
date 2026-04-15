@@ -5,4 +5,7 @@ describe('template spec', () => {
     cy.contains('Sign in').click()
   })
   sign()
+  {
+    cy.get('input', 'button')
+  }
 })
