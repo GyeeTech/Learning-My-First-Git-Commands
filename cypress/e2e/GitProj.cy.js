@@ -3,4 +3,5 @@ describe('template spec', () => {
     cy.visit('https://cnn.com')
     cy.get('nb card', 'header')
   })
+  sign()
 })
