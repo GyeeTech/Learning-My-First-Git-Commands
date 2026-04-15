@@ -4,8 +4,7 @@ describe('template spec', () => {
     cy.get('nb card', 'header')
     cy.contains('Sign in').click()
   })
-  sign()
-  {
-    cy.get('input', 'button')
+  sign(){
+    cy.get('div', 'span')
   }
 })
